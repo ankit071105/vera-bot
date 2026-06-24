@@ -1,0 +1,1 @@
+"""Vera challenge bot package."""
